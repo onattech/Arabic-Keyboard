@@ -74,8 +74,8 @@ function add(c) {
   let updatedValue = textbox.value.slice(0, n) + c + textbox.value.slice(n)
   document.getElementById('text').value = updatedValue
   textbox.focus()
-  textbox.selectionStart = n + 1
-  textbox.selectionEnd = n + 1
+  textbox.selectionStart = n + c.length
+  textbox.selectionEnd = n + c.length
   if (!shiftBeingPressed && shift) {
     shift = false  
     document.getElementById('ShiftLeft').classList.toggle('keydown')
@@ -145,7 +145,7 @@ let dict = {
   KeyW:         ['ص', 'ً', 'W'],
   KeyE:         ['ث', 'ُ', 'E'],
   KeyR:         ['ق', 'ٌ', 'R'],
-  KeyT:         ['ف', 'ﻹ', 'T'],
+  KeyT:         ['ف', 'لإ', 'T'],
   KeyY:         ['غ', 'إ', 'Y'],
   KeyU:         ['ع', '`', 'U'],
   KeyI:         ['ه', '÷', 'I'],
@@ -158,7 +158,7 @@ let dict = {
   KeyS:         ['س', 'ٍ', 'S'],
   KeyD:         ['ي', ']', 'D'],
   KeyF:         ['ب', '[', 'F'],
-  KeyG:         ['ل', 'ﻷ', 'G'],
+  KeyG:         ['ل', 'لأ', 'G'],
   KeyH:         ['ا', 'أ', 'H'],
   KeyJ:         ['ت', 'ـ', 'J'],
   KeyK:         ['ن', '،', 'K'],
@@ -170,7 +170,7 @@ let dict = {
   KeyX:         ['ء', 'ْ', 'X'],
   KeyC:         ['ؤ', '{', 'C'],
   KeyV:         ['ر', '}', 'V'],
-  KeyB:         ['ﻻ', 'ﻵ', 'B'],
+  KeyB:         ['لا', 'لآ', 'B'],
   KeyN:         ['ى', 'آ', 'N'],
   KeyM:         ['ة', "'", 'M'],
   Comma:        ['و', ',', ','],
